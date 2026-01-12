@@ -1,0 +1,13 @@
+header{
+    background-color: #1eff29;
+    color: black;
+    max-width: 600px;
+    text-align: center;
+}
+h1{
+    margin: 0;
+}
+p{
+    font-style: italic;
+    margin-top: auto;
+}

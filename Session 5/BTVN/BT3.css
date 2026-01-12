@@ -1,0 +1,23 @@
+main{
+    background-color: #f4f4f9;
+    max-width: 600px;
+}
+h1{
+    color: #1e90ff;
+    text-align: center;
+    margin: 0;
+}
+#ov{
+    text-align: center;
+    margin-top: auto;
+}
+#c1{
+    text-decoration: underline line-through;
+}
+#c2{
+    font-weight: bold;
+}
+#c4{
+    word-spacing: 2px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}

@@ -1,0 +1,37 @@
+body{
+    text-align: center;
+}
+header{
+    background-color: rgb(238, 234, 234);
+    max-width: 600px;
+    margin: auto;
+}
+h2,h3{
+    color: blue;
+}
+#ov{
+    font-style: italic;
+    color: blue;
+    font-size: smaller;
+}
+#s1{
+    color: red;
+}
+#s2{
+    font-style: italic
+}
+#s3{
+    text-decoration: underline;
+}
+#s4{
+    font-weight: bold
+}
+img{
+    width: 150px;
+    height: 100px;
+    margin-bottom: 12px;
+}
+hr{
+    max-width: 600px;
+    color: gray;
+}

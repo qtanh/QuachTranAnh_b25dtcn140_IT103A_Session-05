@@ -1,0 +1,20 @@
+main{
+    text-align: center;
+}
+h1{
+    color: #1e90ff;
+}
+button{
+    background-color: #00bfff;
+    color: white;
+}
+input{
+    border: 2px solid #1e90ff;
+    width: 235px;
+}
+textarea{
+    border: 2px solid #1e90ff;
+}
+hr{
+    max-width: 500px;
+}
